@@ -1,0 +1,11 @@
+data/
+output/
+*.csv.gz
+*.cbm
+submission*.csv
+submission-top10*.txt
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.venv/
